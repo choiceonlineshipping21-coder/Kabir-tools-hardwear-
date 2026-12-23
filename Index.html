@@ -1,1 +1,292 @@
 index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102b50">
+
+<title>Kabir Tools & Hardware | Online Store</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fa;
+    color: #172b45;
+}
+
+header {
+    background: #102b50;
+    color: white;
+    padding: 18px 5%;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #e5b84b;
+}
+
+.tagline {
+    font-size: 12px;
+    margin-top: 5px;
+    color: #ddd;
+}
+
+nav {
+    background: #183d69;
+    padding: 12px 5%;
+    display: flex;
+    gap: 22px;
+    overflow-x: auto;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    white-space: nowrap;
+    font-size: 14px;
+}
+
+.search-box {
+    padding: 20px 5%;
+    background: white;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.hero {
+    margin: 18px 5%;
+    padding: 35px 22px;
+    background: linear-gradient(135deg,#102b50,#285b91);
+    border-radius: 12px;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.hero button {
+    margin-top: 20px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    background: #e5b84b;
+    font-weight: bold;
+}
+
+.section {
+    padding: 20px 5%;
+}
+
+.section h2 {
+    font-size: 21px;
+    margin-bottom: 17px;
+}
+
+.categories {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 12px;
+}
+
+.category {
+    background: white;
+    padding: 22px 10px;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: bold;
+    box-shadow: 0 2px 8px #0000000d;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 13px;
+}
+
+.product {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px #0000000d;
+    padding-bottom: 12px;
+}
+
+.product img {
+    width: 100%;
+    height: 145px;
+    object-fit: contain;
+    padding: 10px;
+    background: white;
+}
+
+.product h3 {
+    font-size: 14px;
+    padding: 8px 10px;
+}
+
+.price {
+    color: #163d6a;
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+.order-btn {
+    display: block;
+    margin: 10px;
+    padding: 10px;
+    background: #128c50;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+footer {
+    background: #102b50;
+    color: white;
+    padding: 30px 5%;
+    line-height: 1.9;
+    font-size: 14px;
+    margin-top: 25px;
+}
+
+footer h2 {
+    color: #e5b84b;
+}
+
+@media(min-width:700px) {
+    .categories {
+        grid-template-columns: repeat(4,1fr);
+    }
+
+    .products {
+        grid-template-columns: repeat(4,1fr);
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">KABIR <span>TOOLS</span> & HARDWARE</div>
+    <div class="tagline">Quality Tools. Trusted Service.</div>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#categories">Categories</a>
+    <a href="#products">Products</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="search-box">
+    <input type="search" id="search" placeholder="Search tools and products..." oninput="searchProducts()">
+</div>
+
+<section class="hero">
+    <h1>Welcome to Kabir Tools & Hardware</h1>
+    <p>Your trusted destination for Power Tools, Hand Tools and Machine Accessories.</p>
+    <button onclick="document.getElementById('products').scrollIntoView()">SHOP NOW</button>
+</section>
+
+<section class="section" id="categories">
+    <h2>Shop By Categories</h2>
+
+    <div class="categories">
+        <div class="category">⚙️<br>Power Tools</div>
+        <div class="category">🔨<br>Hand Tools</div>
+        <div class="category">🛠️<br>Accessories</div>
+        <div class="category">🔥<br>New Arrivals</div>
+    </div>
+</section>
+
+<section class="section" id="products">
+    <h2>Trending Products</h2>
+
+    <div class="products" id="productList">
+
+        <div class="product">
+            <img src="https://placehold.co/300x220?text=Angle+Grinder" alt="Angle Grinder">
+            <h3>Angle Grinder</h3>
+            <p class="price">Price on Request</p>
+            <a class="order-btn" href="https://wa.me/917096438228?text=Hello%20Kabir%20Tools%2C%20I%20want%20to%20enquire%20about%20Angle%20Grinder">Enquire on WhatsApp</a>
+        </div>
+
+        <div class="product">
+            <img src="https://placehold.co/300x220?text=Drill+Machine" alt="Drill Machine">
+            <h3>Drill Machine</h3>
+            <p class="price">Price on Request</p>
+            <a class="order-btn" href="https://wa.me/917096438228?text=Hello%20Kabir%20Tools%2C%20I%20want%20to%20enquire%20about%20Drill%20Machine">Enquire on WhatsApp</a>
+        </div>
+
+        <div class="product">
+            <img src="https://placehold.co/300x220?text=Blower" alt="Blower">
+            <h3>Power Blower</h3>
+            <p class="price">Price on Request</p>
+            <a class="order-btn" href="https://wa.me/917096438228?text=Hello%20Kabir%20Tools%2C%20I%20want%20to%20enquire%20about%20Blower">Enquire on WhatsApp</a>
+        </div>
+
+        <div class="product">
+            <img src="https://placehold.co/300x220?text=Cutting+Blade" alt="Cutting Blade">
+            <h3>Cutting Blade</h3>
+            <p class="price">Price on Request</p>
+            <a class="order-btn" href="https://wa.me/917096438228?text=Hello%20Kabir%20Tools%2C%20I%20want%20to%20enquire%20about%20Cutting%20Blade">Enquire on WhatsApp</a>
+        </div>
+
+    </div>
+</section>
+
+<footer id="contact">
+    <h2>Kabir Tools & Hardware</h2>
+    <p>Power Tools | Hand Tools | Accessories</p>
+    <p>Address: Navavas Bhemal, Ambaji Kheralu Highway, National Complex</p>
+    <p>Contact: 7096438228</p>
+    <p>Contact: 9427638228</p>
+    <p>WhatsApp: 7096438228</p>
+    <p>© 2026 Kabir Tools & Hardware. All Rights Reserved.</p>
+</footer>
+
+<script>
+function searchProducts() {
+    const query = document.getElementById("search").value.toLowerCase();
+    const products = document.querySelectorAll(".product");
+
+    products.forEach(product => {
+        const name = product.innerText.toLowerCase();
+        product.style.display = name.includes(query) ? "block" : "none";
+    });
+}
+</script>
+
+</body>
+</html>
